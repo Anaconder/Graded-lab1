@@ -39,4 +39,5 @@ Loop through the result array using forEach
 In each loop, convert person.age to a number and add it to totalAge
 After the loop, divide totalAge by result.length to get the average
 
+for each doesn't need return 
       
